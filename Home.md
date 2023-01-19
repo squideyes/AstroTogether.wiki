@@ -12,3 +12,4 @@
 * Login & club membership are non-exclusive
 * Import groups
 * Photos
+* Caching
