@@ -13,3 +13,4 @@
 * Import groups
 * Photos
 * Caching
+* group info 
