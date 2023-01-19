@@ -11,3 +11,4 @@
 * preset locations
 * Login & club membership are non-exclusive
 * Import groups
+* Photos
