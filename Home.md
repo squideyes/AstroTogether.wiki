@@ -14,3 +14,5 @@
 * Photos
 * Caching
 * group info 
+* club express import
+* opt in/ opt-out policy
