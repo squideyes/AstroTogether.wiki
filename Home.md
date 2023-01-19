@@ -5,3 +5,9 @@
 * Private & public groups
 * Chat amongst group
 * Email login
+* Alerts
+* Mapping w/directions and notes
+* Apple & Google Play stores
+* preset locations
+* Login & club membership are non-exclusive
+* Import groups
