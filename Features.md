@@ -1,5 +1,6 @@
 **AstroTogether** is an easy-to-use phone-app (iPhone & Android) that astronomy-club members may use to create and manage ad-hoc observing events.  The initial functionality will include:
 
+  * Open-source 
   * Multi-tenant design
   * Club-setup will be via an Admin Website
   * A user-import facility will be provided
