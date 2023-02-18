@@ -1,12 +1,8 @@
 **AstroTogether** facilitates the creation and management of ad-hoc observing events:
+  * User interaction through a MAUI (Android + iPhone) app
+  * Club-setup and management via a Blazor WASM site
 
 
-  * User interaction through and Android / iPhone app
-  * Club-setup and management via an Admin Website
-
-
-  * Open-source 
-  * Multi-tenant
   * A user-import facility will be provided
   * An API for user maintenance will be provided
   * Each club must have at least one "Club-Admin" user
@@ -26,8 +22,10 @@
     * A club-specific library of shared observing site info will be maintained 
   * "I Will Attend" polls administered by event coordinators
 * Tecnical:
-  * App will be written in MAUI
-  * Cloud functionality will be hosted in Azure
+  * Android / iPhone app written in MAUI
+  * Open-source 
+  * Multi-tenant
+  * Cloud functionality hosted in Azure
   * A simple SQL Server-hosted database
   * SignalR service 
   * Blob storage
