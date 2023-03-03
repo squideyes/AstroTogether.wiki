@@ -19,7 +19,7 @@
   * Attendees of a given event share a single group chat
     * Crew members may create private channels amongst themselves
     * Event invites may be sent out via an email link
-  * Technical:
+  * Technology:
     * Android / iPhone app written in MAUI
     * Open-source 
     * Multi-tenant
